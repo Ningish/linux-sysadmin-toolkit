@@ -4,7 +4,7 @@
 set -euo pipefail
 
 TARGET="${1:-1.1.1.1}"
-DOMAIN="${2:-s3kgroup.it}"
+DOMAIN="${2:-example.com}"
 
 echo "=========================================="
 echo " NETWORK & DNS DIAGNOSTICS"
