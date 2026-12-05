@@ -10,5 +10,6 @@ Raccolta essenziale di script Bash e note operative per la diagnostica di sistem
 ## Utilizzo rapido
 
 ```bash
-chmod +x sys-health-check.sh
+chmod +x sys-health-check.sh net-diag.sh
 ./sys-health-check.sh
+./net-diag.sh 1.1.1.1 example.com
